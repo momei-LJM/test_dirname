@@ -1,0 +1,19 @@
+{
+  "name": "test_dirname",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsdown",
+    "build:jsapi":"npx tsx build.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.13.1",
+  "dependencies": {},
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "tsdown": "0.20.0-beta.3"
+  }
+}
